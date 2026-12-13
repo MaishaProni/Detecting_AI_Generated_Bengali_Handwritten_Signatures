@@ -1,0 +1,50 @@
+{
+  "gpt_grouping": "name",
+  "cfg": {
+    "n_folds": 5,
+    "fold_seed": 2027,
+    "img_size": 224,
+    "models": [
+      "custom_cnn",
+      "resnet18",
+      "efficientnet_b0",
+      "mobilenet_v2",
+      "densenet121"
+    ],
+    "main_views": [
+      "orig",
+      "stroke"
+    ],
+    "extra_views": [
+      "binary"
+    ],
+    "extra_seeds": [
+      1,
+      2
+    ],
+    "batch_size": 32,
+    "max_epochs": 30,
+    "patience": 6,
+    "warmup_epochs": 3,
+    "lr_head": 0.001,
+    "lr_finetune": 0.0001,
+    "lr_custom": 0.001,
+    "weight_decay": 0.0001,
+    "max_hours": 11.0,
+    "save_ckpt": true,
+    "clip_model": "openai/clip-vit-large-patch14",
+    "external_detectors": [
+      "delpot/steganograph-ia-detector",
+      "Smogy/SMOGY-Ai-images-detector",
+      "umm-maybe/AI-image-detector",
+      "Organika/sdxl-detector"
+    ],
+    "degradations": [
+      "scan",
+      "printscan",
+      "camera"
+    ],
+    "n_boot": 1000
+  },
+  "data_root": "<dataset root>"
+}
